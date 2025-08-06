@@ -1,0 +1,89 @@
+/*
+Template Name: Solar
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+/*********************about****************/
+.qual_1il span{
+background:#86bb46;
+width:70px;
+height:70px;
+line-height:70px; 
+ }
+.qual_1i:hover .qual_1il span{
+background:#0c121d; 
+ }
+.mission_1lir{
+min-height:250px; 
+ }
+/*********************about_end****************/
+
+
+
+@media screen and (max-width : 767px){
+.qual_1ir p{
+text-align:left;
+ } 
+#choose .mt-5{
+margin-top:0!important; 
+ }
+.mission_1 .pe-0{
+padding-right:12px!important;
+}
+.mission_1 .ps-0{
+padding-left:12px!important;
+}
+.mission_1l {
+margin-top:8px;
+margin-bottom:8px; 
+ }
+.mission_1lir  h5{
+text-align:center; 
+ }
+.mission_1lir {
+min-height:auto; 
+ }
+.mission_1lil img {
+height:auto; 
+ }
+ }
+
+@media (min-width:576px) and (max-width:767px) {
+
+ }
+@media (min-width:768px) and (max-width:991px) {
+.qual_1il span {
+width: 40px;
+height: 40px;
+line-height: 40px;
+font-size:16px!important;
+}
+.mission_1lir {
+padding:10px!important; 
+ }
+.mission_1lir p{
+font-size:14px;
+ }
+.mission_1lir h5{
+font-size:16px;
+ }
+ }
+
+@media (min-width:992px) and (max-width:1200px) {
+.qual_1il span {
+width: 60px;
+height: 60px;
+line-height: 60px;
+font-size:20px!important;
+}
+
+.mission_1lir p{
+font-size:14px;
+ }
+
+ }
+
+
+

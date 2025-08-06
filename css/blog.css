@@ -1,0 +1,87 @@
+/*
+Template Name: Solar
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+/*********************blog****************/
+.blog_1r1 ul li a {
+background: #fff;
+margin: 0px 2px 6px 0px;
+padding: 8px 16px 8px 16px;
+display: inline-block;
+font-size: 14px;
+text-transform:uppercase;
+}
+.blog_1r1 ul li a:hover {
+background:#86bb46;
+color:#fff;
+}
+
+.blog_1d1 blockquote {
+border-left: 5px solid #86bb46;
+padding: 20px;
+}
+.blog_1d1ir ul li a {
+background: #86bb46;
+}
+/*********************blog_end****************/
+
+
+
+@media screen and (max-width : 767px){
+.blog_1r {
+margin-top:15px; 
+ }
+.blog_1r1 h5{
+text-align:center; 
+ }
+.blog_1r4 h5{
+text-align:center; 
+ }
+.blog_1r4 h6{
+text-align:center; 
+ }
+.blog_1l1  h6{
+text-align:center; 
+ }
+.blog_1d1ir {
+margin-top:15px;
+text-align:left!important; 
+ }
+.news_dt1r4  h4{
+text-align:center;  
+ }
+.news_dt1r4ir h5{
+font-size:16px; 
+ }
+.news_dt1r4ir h5 a{
+font-size:12px; 
+ }
+.news_dt1r4ir p{
+font-size:14px; 
+ }
+.blog_1d2 h4{
+text-align:center;   
+ }
+.blog_1d2 h6{
+text-align:center;   
+ }
+ }
+
+@media (min-width:576px) and (max-width:767px) {
+
+ }
+@media (min-width:768px) and (max-width:991px) {
+.blog_1d1i  ul li{
+margin-bottom:8px; 
+ }
+ }
+
+@media (min-width:992px) and (max-width:1200px) {
+
+ }
+
+
+
